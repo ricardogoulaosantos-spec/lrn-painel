@@ -1,6 +1,9 @@
 # Painel LRN (Shiny) · versão de demonstração
 
 Painel do mercado de trabalho formal construído a partir da Lista de Relação Nominal (LRN).
+**Abrir o painel:** <https://ricardogoulaosantos-spec.github.io/lrn-painel/>
+(endereço curto, que reencaminha para a app em <https://01a26988-14bd-0dc3-3419-3255e97c6be7.share.connect.posit.cloud>)
+
 **Dados fictícios:** painel simulado 2015–2025, escala 1:20. Serve apenas para demonstração.
 
 ## Conteúdo deste repositório
@@ -19,6 +22,10 @@ Painel do mercado de trabalho formal construído a partir da Lista de Relação 
 4. Escolha o repositório, o ramo `main` e o ficheiro principal `app.R`.
 5. Deixe ligado **Automatically publish on push** e clique em **Publish**.
 6. Copie o endereço público (`https://<id>.share.connect.posit.cloud`) para usar nas apresentações.
+
+## Endereço curto e código QR
+A pasta `docs/` é publicada pelo GitHub Pages e só contém uma página que reencaminha para a app.
+Os códigos QR para slides e cartazes estão em `docs/qr/` (PNG e SVG).
 
 ## Antes de cada demonstração
 - Abra o endereço **5–10 minutos antes**. Em planos gratuitos a app adormece quando não é usada e o primeiro arranque pode levar um minuto.
